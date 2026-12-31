@@ -68,7 +68,7 @@ figure img{aspect-ratio:6/5;object-fit:cover}figure:nth-child(3) img{object-posi
 .g{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}label{display:block;font-weight:600;font-size:15px}
 input,textarea{display:block;width:100%;margin-top:5px;padding:11px 12px;font:16px/1.4 "Instrument Sans",sans-serif;color:var(--encre);background:#fff;border:1.5px solid #6f625c;border-radius:0;min-height:48px}
 output{display:block;margin:20px 0;padding:14px 16px;background:#eaf2ee;font-weight:600}output.bad{background:#fbe6e7;color:#7d131a}
-#ok{margin-top:20px;border:2px solid var(--volet);padding:18px}#ok pre{white-space:pre-wrap;font:15px/1.5 "Instrument Sans",sans-serif;background:#f3f3f1;padding:12px;margin:12px 0}#ok .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#ok button.alt{background:var(--volet)}
+#ok,.pret{margin-top:20px;border:2px solid var(--volet);padding:18px}#ok pre,.pret pre{white-space:pre-wrap;font:15px/1.5 "Instrument Sans",sans-serif;background:#f3f3f1;padding:12px;margin:12px 0}#ok .row,.pret .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#ok button.alt,.pret button.alt{background:var(--volet)}
 table{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:12px 0 12px 10px;border-bottom:1px solid #cfc6c1;vertical-align:top}th{font-size:15px}th:first-child,td:first-child{text-align:left;padding-left:0}td:nth-child(2){font-weight:700}td:nth-child(2),td:nth-child(3){white-space:nowrap}
 .rates ul{padding-left:20px;margin:22px 0 0}
 .rose{background:var(--rose)}.split2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:center}
@@ -79,12 +79,20 @@ table{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:ta
 .eau{background:#175a80;color:#fff}.eau .split2{align-items:start}.eau img{margin-bottom:32px;aspect-ratio:3/2;object-fit:cover}.eau h2{font-size:clamp(29px,3.4vw,46px)}.eau .shops li{border-color:#8fb4c9}.plain{padding-left:20px;margin:18px 0 26px}.plain li{margin-bottom:8px}.shops{list-style:none;margin:12px 0 0;padding:0}.shops li{padding:12px 0;border-top:1px solid #8d6468}.shops b,.shops a{display:block}.shops a{font-weight:700;width:fit-content}.v{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .faq{display:grid;grid-template-columns:1fr 1fr;gap:36px 64px;margin-top:40px}.faq p{margin-top:8px}
  .km{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px clamp(32px,6vw,88px);margin-top:44px}.km>div{border-top:4px solid var(--lampe);padding-top:20px}.km .n{margin:0;font:400 clamp(56px,8.5vw,120px)/1 "Young Serif",serif;color:var(--lampe);white-space:nowrap}.green .km h3{margin-top:14px;font-size:26px}.km ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.km li{background:#fff;color:var(--encre);font-weight:600;padding:5px 12px}.km .btn{margin-top:12px}
+#courses .intro{margin-bottom:44px}.velos.trois{grid-template-columns:repeat(3,minmax(0,1fr))}.trois li{border-color:var(--volet);display:flex;flex-direction:column}.trois p:last-child{margin-top:auto;padding-top:16px}.dim{margin-top:52px;background:var(--lampe);padding:24px clamp(18px,3vw,32px)}.dim p{max-width:75ch}.pres{margin-top:56px}.com{list-style:none;margin:16px 0 0;padding:0}.com li{display:grid;grid-template-columns:minmax(0,4fr) 72px minmax(0,7fr);gap:4px 24px;padding:13px 0;border-bottom:1px solid #cfc6c1}.com a,.com strong{font-weight:700}.note{font-size:15px}
 .pad{position:relative;color:var(--encre);max-width:560px;width:100%;justify-self:center;padding:64px clamp(20px,4vw,40px) 34px;background:linear-gradient(#e9b9bb,#e9b9bb) 0 50px/100% 2px no-repeat,#fffdf4;box-shadow:0 2px 0 #d9d2bd,0 5px 0 #fffdf4,0 7px 0 #cdc5ae,0 22px 34px rgba(0,0,0,.45)}
 .pad::before{content:"";position:absolute;left:14px;right:14px;top:-16px;height:42px;background:radial-gradient(circle at 50% 33px,#1f130e 0 5px,transparent 5.5px) 50% 0/28px 42px repeat-x,linear-gradient(90deg,transparent 12px,#d5d8da 12px 14px,#8b9094 14px 16px,transparent 16px) 50% 0/28px 34px repeat-x}
 .pad ul{list-style:none;margin:0;padding:0}.pad h3{font-size:20px;color:var(--rouge)}.pad .jour{margin-bottom:18px}.pad ul ul li,.fixe li{border-bottom:1px solid #b9cfe0;padding:7px 0}.pad li li,.fixe li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px}#calepin .split2{align-items:start}.pad a,.fixe b{font-weight:600;line-height:1.35}.pad span{display:block;font-size:15px;line-height:1.4}.fixe{margin-top:26px}.ag{display:flex;flex-wrap:wrap;gap:8px 24px}.ag a{font-weight:700}[hidden]{display:none!important}
+header.sous{min-height:min(66vh,580px)}.sous h1{font-size:clamp(38px,4.7vw,70px);line-height:1.03}.sous .lead{max-width:44ch;margin-bottom:8px}header.eau{background:#175a80}header.jaune{background:var(--lampe);color:var(--encre)}header.wood{background:repeating-linear-gradient(90deg,#1f130e 0 2px,var(--bois) 2px 74px,#1f130e 74px 76px,#30201a 76px 138px)}header.sous>img{object-position:50% 50%}
+nav [aria-current]{font-weight:700;text-decoration:underline;text-decoration-thickness:2px}
+.portes li{position:relative;min-height:92px}.portes a{font:400 25px/1.15 "Young Serif",serif;text-decoration:none}.portes a::after{content:"";position:absolute;inset:0}.portes a small{font:400 16px/1.4 "Instrument Sans",sans-serif;margin-top:5px}.portes li:hover a{text-decoration:underline}.portes li:hover{background:linear-gradient(90deg,#fff calc(100% - 34px),var(--rouge) calc(100% - 34px))}.portes li:focus-within{background:linear-gradient(90deg,var(--lampe) calc(100% - 34px),var(--volet) calc(100% - 34px))}
+.livre{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,6vw,88px);align-items:start}.k2{color:#cfe0d8;font-size:16px}.livre summary{list-style:none;width:fit-content}.livre summary::-webkit-details-marker{display:none}.livre form{margin-top:16px;background:#fff;color:var(--encre);padding:clamp(18px,2.6vw,32px)}.livre form h3{margin:0}fieldset{border:0;margin:0 0 16px;padding:0}legend{font-weight:600;font-size:15px;padding:0}
+.notes{display:flex;gap:2px}.notes label{position:relative;font-size:38px;line-height:1;padding:4px 5px;cursor:pointer;color:#cfc6c1}.notes input{position:absolute;inset:0;opacity:0;margin:0;min-height:0;height:100%;cursor:pointer}.notes label:has(input:checked),.notes label:has(~label input:checked){color:var(--rouge)}.notes label:has(input:focus-visible){outline:3px solid var(--encre)}.err{color:#7d131a;font-weight:600;margin:12px 0}.err:empty{display:none}#fa .btn{margin-top:16px}
+.moy{font-size:20px}.moy strong{font:400 44px/1 "Young Serif",serif;color:var(--lampe);margin-right:8px}.avis{list-style:none;margin:56px 0 0;padding:0;columns:2;column-gap:clamp(32px,6vw,88px)}.avis li{break-inside:avoid;border-top:1px solid #5f8a78;padding:22px 0 34px}.et{font-size:22px;letter-spacing:3px;color:var(--lampe)}.et i{color:#5f8a78;font-style:normal}blockquote{margin:10px 0 0;font:400 21px/1.45 "Young Serif",serif}.qui{margin-top:14px}.rep{margin-top:12px;padding-left:18px;border-left:3px solid var(--lampe)}
 footer{background:var(--vert);color:#fff}footer .wrap{padding-block:64px}.sig{font-size:clamp(34px,6vw,76px)}footer .btn{margin-top:24px}
 @media(max-width:900px){.pad{margin-top:16px}.km{grid-template-columns:minmax(0,1fr)}.velos{grid-template-columns:repeat(2,minmax(0,1fr))}.trio{grid-template-columns:minmax(0,1fr)}header{grid-template-columns:minmax(0,1fr);min-height:0}header>img{order:-1;aspect-ratio:4/3}.panel{padding-bottom:36px}h1{margin-top:22px}.split,.split2,.ask,.faq{grid-template-columns:minmax(0,1fr)}.facade{grid-template-columns:repeat(6,minmax(0,1fr))}}
-@media(max-width:700px){.velos{grid-template-columns:minmax(0,1fr)}.steps ol{grid-template-columns:minmax(0,1fr)}body{font-size:16px}.intro,.duo{grid-template-columns:minmax(0,1fr)}.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}figure{grid-column:span 1}figure.big,figure:nth-child(2){grid-column:span 2}.facade{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 14px}table{font-size:14px}th{font-size:13px}h3{font-size:19px}}
+@media(max-width:900px){.livre{grid-template-columns:minmax(0,1fr)}.avis{columns:1}.velos.trois{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.com li{grid-template-columns:minmax(0,1fr) auto}.com span{grid-column:1/-1}.velos{grid-template-columns:minmax(0,1fr)}.steps ol{grid-template-columns:minmax(0,1fr)}body{font-size:16px}.intro,.duo{grid-template-columns:minmax(0,1fr)}.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}figure{grid-column:span 1}figure.big,figure:nth-child(2){grid-column:span 2}.facade{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 14px}table{font-size:14px}th{font-size:13px}h3{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">
@@ -368,10 +376,10 @@ footer{background:var(--vert);color:#fff}footer .wrap{padding-block:64px}.sig{fo
     },
     {
      "@type": "Question",
-     "name": "How far are the ski slopes?",
+     "name": "When do we pay?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "By car, the Cordon slopes are 8 minutes away (5 km), the Combloux slopes 10 minutes (5 km) and the Princesse gondola, for Megève, 10 minutes (6 km)."
+      "text": "Nothing is due when you send a request. Once accepted, the owner sends the contract and a payment link."
      }
     },
     {
@@ -388,78 +396,6 @@ footer{background:var(--vert);color:#fff}footer .wrap{padding-block:64px}.sig{fo
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Yes, the chalet is kids-friendly. A cot, a high chair and a small baby food processor are available."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Where can we hire skis near the chalet?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "In Combloux village, 4 km away: Skiset Ski and Bike and Intersport Le Splendid both take online bookings."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Where can we hire an electric mountain bike or get a bike repaired?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "In Combloux village, 4 km away, Riding Zone and Ski and Bike hire out electric mountain bikes, and Riding Zone repairs all brands. A mechanic, Mont Blanc Vélo, can also come to the chalet."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can we swim near the chalet?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, from mid-June to early September, at the Combloux biotope lake, 4 km away: chlorine-free swimming, filtered by plants, facing Mont Blanc."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which golf courses are nearby?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The closest is Mont d’Arbois in Megève (18 holes, 12 km). There are also courses in Chamonix, Flaine and Le Grand-Bornand, and indoor golf in Sallanches."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How many kilometres of ski slopes can we reach?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "100 km with the Portes du Mont-Blanc pass (Combloux, the Jaillet side of Megève and La Giettaz, linked on skis, plus Cordon, not linked). Up to 445 km with the Évasion Mont-Blanc pass, which adds the rest of Megève, Saint-Gervais, Saint-Nicolas de Véroce, Les Contamines-Montjoie and Hauteluce."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which days are the markets?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Wednesday mornings in Combloux, Friday mornings in Megève and Saturday mornings in Sallanches. In Megève, local producers also set up on some Sunday mornings, mostly in the holidays."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Are there spas near the chalet?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, nine places welcome day visitors within 15 km, including Les Bains du Mont-Blanc in Saint-Gervais (12 km) and the Palais spa in Megève (9 km)."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do we need a car?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "It is recommended. By car, Geneva airport is about 70 km away, around one hour."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "When do we pay?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Nothing is due when you send a request. Once accepted, the owner sends the contract and a payment link."
      }
     },
     {
@@ -493,17 +429,17 @@ footer{background:var(--vert);color:#fff}footer .wrap{padding-block:64px}.sig{fo
 </script>
 </head>
 <body>
-<a class="skip" href="#maison">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 <header>
  <div class="panel">
-  <nav aria-label="Main navigation"><a href="#maison">The house</a><a href="#chambres">Bedrooms</a><a href="#semaines">Weeks and rates</a><a href="#ski">Ski</a><a href="#autour">Around</a><a href="../index.html" hreflang="fr" lang="fr">Français</a></nav>
+  <nav aria-label="Main navigation"><a href="index.html" aria-current="page">The chalet</a><a href="#semaines">Weeks and rates</a><a href="winter.html">Winter</a><a href="summer.html">Summer</a><a href="spas.html">Spas</a><a href="your-stay.html">Your stay</a><a href="../index.html" hreflang="fr" lang="fr">Français</a></nav>
   <h1>La Grange de mon père</h1>
   <p class="lead">A family chalet to rent between Combloux and Cordon, facing Mont Blanc. Ten people, five bedrooms, and firewood for the hearth is provided.</p>
   <p class="cta"><a class="btn" href="#semaines">See available weeks</a><span>From €1,500 a week</span></p>
  </div>
  <img src="../images/chalet-facade-1800.webp" srcset="../images/chalet-facade-900.webp 900w, ../images/chalet-facade-1800.webp 1800w" sizes="(max-width:900px) 100vw, 60vw" width="1800" height="1124" alt="Dark timber front of La Grange de mon père in Combloux, green shutters, balcony and garden" fetchpriority="high">
 </header>
-<main>
+<main id="main">
 <section id="maison" class="wrap">
  <div class="intro"><h2>Wood everywhere, and a fire in the middle</h2>
  <p>The living room gathers around the fireplace. It opens onto a wide terrace above a 2,300 m² garden planted with trees. The dining table stands right beside the fire.</p></div>
@@ -515,7 +451,7 @@ footer{background:var(--vert);color:#fff}footer .wrap{padding-block:64px}.sig{fo
  <li><h2>Garage and private parking</h2><p>A garage for one car, plus private outdoor parking for 3 or 4 vehicles.</p></li>
  <li><h2>Great for cyclists</h2><p>The chalet and its garage suit cyclists very well: bikes sleep under cover. Combloux has a free pump track and mountain bike trails.</p></li>
 </ul></div></section>
-<section class="green"><div class="wrap split">
+<section id="souvenirs" class="green"><div class="wrap split">
  <img src="../images/mur-souvenirs-1800.webp" srcset="../images/mur-souvenirs-900.webp 900w, ../images/mur-souvenirs-1800.webp 1800w" sizes="(max-width:900px) 100vw, 55vw" width="1800" height="1423" alt="Old red skis, mountain boots, canvas rucksack and storm lantern on the wall" loading="lazy" decoding="async">
  <div><h2>Red skis and a storm lantern on the wall</h2>
  <p>Beside them, old mountain boots and a canvas rucksack. The chalet keeps the things of people who love the mountains.</p>
@@ -566,7 +502,7 @@ footer{background:var(--vert);color:#fff}footer .wrap{padding-block:64px}.sig{fo
  </ul>
  <p class="small">2027 availability and prices as of 30 December 2026. After 1 July, and for Christmas, prices are on request.</p>
 </div></section>
-<section class="wrap steps"><h2>You only pay once accepted</h2><ol>
+<section id="etapes" class="wrap steps"><h2>You only pay once accepted</h2><ol>
  <li><h3>You send a request</h3><p>It is free and commits you to nothing.</p></li>
  <li><h3>The owner replies</h3><p>Once accepted, you receive the contract and a payment link.</p></li>
  <li><h3>You pay to book</h3><p>Payment confirms your dates. The balance is due before arrival.</p></li></ol></section>
@@ -585,53 +521,26 @@ footer{background:var(--vert);color:#fff}footer .wrap{padding-block:64px}.sig{fo
  <table><thead><tr><th scope="col">Period</th><th scope="col">Week</th><th scope="col">Night</th><th scope="col">Min. nights</th></tr></thead><tbody><tr><td>6 February to 21 February 2027</td><td>€2,600</td><td>€372</td><td>7</td></tr><tr><td>21 February to 28 February 2027</td><td>€2,600</td><td>€372</td><td>on request</td></tr><tr><td>28 February to 7 March 2027</td><td>€2,506</td><td>€358</td><td>on request</td></tr><tr><td>7 March to 5 June 2027</td><td>€2,600</td><td>€372</td><td>7</td></tr><tr><td>5 June to 20 June 2027</td><td>€1,500</td><td>€215</td><td>14</td></tr><tr><td>20 June to 1 July 2027</td><td>€1,500</td><td>€215</td><td>7</td></tr></tbody></table>
  <ul><li>€800 deposit</li><li>Firewood provided</li><li>Non-smoking chalet</li><li>Cleaning, linen and tourist tax: to be confirmed with the owner</li></ul></div>
 </section>
-<section id="ski" class="green"><div class="wrap">
- <h2>Up to 445 km of slopes</h2>
- <p>The chalet is 5 km from the Combloux slopes and 6 km from the Princesse gondola in Megève. Your ski pass decides how far you go.</p>
- <div class="km">
-  <div><p class="n">100 km</p><h3>Les Portes du Mont-Blanc</h3>
-  <p>The family ski area, linked on skis between three resorts:</p>
-  <ul><li>Combloux</li><li>Megève, Jaillet side</li><li>La Giettaz</li></ul>
-  <p>Cordon is included in the pass but not linked on skis. Season runs to 21 March 2027.</p>
-  <p><a class="btn" href="https://www.lesportesdumontblanc.fr/hiver/" target="_blank" rel="noopener">Portes du Mont-Blanc website</a></p></div>
-  <div><p class="n">445 km</p><h3>Évasion Mont-Blanc</h3>
-  <p>The big pass. On top of the Portes du Mont-Blanc slopes, it adds:</p>
-  <ul><li>Megève, all sectors</li><li>Saint-Gervais</li><li>Saint-Nicolas de Véroce</li><li>Les Contamines-Montjoie</li><li>Hauteluce</li></ul>
-  <p>All on a single pass, with 110 lifts.</p>
-  <p><a class="btn" href="https://forfait.megeve.com/hiver/domaine-skiable-evasion-mont-blanc/" target="_blank" rel="noopener">Discover Évasion Mont-Blanc</a></p></div>
- </div>
-</div></section>
 <section id="autour" class="rose"><div class="wrap split2">
  <div><h2>A hamlet between two resorts</h2>
- <p>In winter, ski on either side, or head out on snowshoes.</p>
- <p>In the warm months: hiking, riding, golf, fishing, and swimming in Combloux’s plant-filtered biotope lake, facing Mont Blanc.</p>
- <p>Trains stop at Sallanches, about ten minutes away by car. Geneva airport is an hour by road.</p><h3>Hire skis in Combloux village</h3>
- <ul class="shops"><li><b>Skiset Ski and Bike</b>64 route de Sallanches, +33 4 50 58 61 82<a href="https://www.skiset.com/station-ski/combloux/magasins/ski-and-bike" target="_blank" rel="noopener">Book online<span class="v">, Skiset Ski and Bike</span></a></li><li><b>Intersport Le Splendid</b>9 chemin de la Promenade, +33 4 50 93 33 65<a href="https://www.intersport-rent.fr/fr/stations-ski/beaufortain/combloux/residence-le-splendid" target="_blank" rel="noopener">Book online<span class="v">, Intersport Le Splendid</span></a></li></ul>
- <h3>Unwind after skiing</h3><p><a class="btn" href="spas.html">See spas open to everyone</a></p></div>
- <div class="signs"><h3>To ski</h3><ul><li><span><b>Foot of the Cordon slopes</b></span><strong>5 km</strong></li><li><span><b>Foot of the Combloux slopes</b><small>La Cry</small></span><strong>5 km</strong></li><li><span><b>Foot of the Megève slopes</b><small>Princesse gondola</small></span><strong>6 km</strong></li></ul><h3>To go out</h3><ul><li><span><b>Combloux village</b><small>Market on Wednesday mornings</small></span><strong>4 km</strong></li><li><span><b>Megève village</b><small>Market on Friday mornings</small></span><strong>9 km</strong></li><li><span><b>Sallanches town</b><small>Market on Saturday mornings</small></span><strong>6 km</strong></li><li><span><b>Saint-Gervais thermal baths</b></span><strong>12 km</strong></li></ul></div>
+ <p>In winter, ski on either side, or head out on snowshoes. In the warm months: hiking, riding, golf, fishing and swimming facing Mont Blanc.</p>
+ <p>Follow the signs to plan your days.</p></div>
+ <div class="signs portes"><ul><li><a href="winter.html">Winter<small>Up to 445 km of slopes, ski hire</small></a></li><li><a href="summer.html">Summer<small>Swimming, golf, electric mountain bikes</small></a></li><li><a href="spas.html">Spas<small>Nine places open to everyone</small></a></li><li><a href="your-stay.html">Your stay<small>Groceries, markets, what’s on this week</small></a></li></ul></div>
 </div></section>
-<section id="calepin" class="wood"><div class="wrap split2">
- <div><h2>This week in the villages</h2>
- <p>We jot down what is on in Combloux and Megève. Tap a line for details on the tourist office website.</p>
- <p>Coming at another time? See the full calendar:</p>
- <p class="ag"><a href="https://www.combloux.com/mon-agenda/agenda-animations/" target="_blank" rel="noopener">Combloux calendar</a><a href="https://www.megeve-tourisme.fr/tout-lagenda/" target="_blank" rel="noopener">Megève calendar</a></p></div>
- <div class="pad"><ul id="notes"><li class="jour"><h3>Thursday 31 december</h3><ul><li data-d="2026-12-31" data-f="2026-12-31"><a href="https://www.megeve-tourisme.fr/agenda/le-village-de-noel/" target="_blank" rel="noopener">Christmas Village, last day</a><span>Megève, 3.30 pm</span></li><li data-d="2026-12-31" data-f="2026-12-31"><a href="https://www.megeve-tourisme.fr/agenda/soiree-du-nouvel-an/" target="_blank" rel="noopener">New Year’s Eve on the village square</a><span>Megève, 6 pm</span></li><li data-d="2026-12-31" data-f="2026-12-31"><a href="https://www.combloux.com/agenda/spectacle-de-feu-les-saltimbanques-de-sabaudia-2/" target="_blank" rel="noopener">Fire show</a><span>Combloux, 6 pm</span></li><li data-d="2026-12-31" data-f="2026-12-31"><a href="https://www.combloux.com/agenda/concert-de-tof-mercier/" target="_blank" rel="noopener">Tof Mercier in concert</a><span>Combloux, 6.30 pm</span></li></ul></li><li class="jour"><h3>Friday 1 january</h3><ul><li data-d="2027-01-01" data-f="2027-01-01"><a href="https://www.combloux.com/agenda/balade-decouverte-de-combloux-et-pause-gourmande-surprise/" target="_blank" rel="noopener">Village walk with a tasting stop</a><span>Combloux, 2.30 pm</span></li></ul></li><li class="jour"><h3>Saturday 2 january</h3><ul><li data-d="2027-01-02" data-f="2027-01-02"><a href="https://www.megeve-tourisme.fr/agenda/samedis-musicaux-aux-loges-blanches/" target="_blank" rel="noopener">Live music at Les Loges Blanches</a><span>Megève, 6 pm</span></li></ul></li><li class="jour"><h3>Sunday 3 january</h3><ul><li data-d="2027-01-03" data-f="2027-01-03"><a href="https://www.megeve-tourisme.fr/agenda/marche-des-producteurs-locaux/" target="_blank" rel="noopener">Local producers’ market</a><span>Megève, 9.30 am</span></li></ul></li><li class="jour"><h3>Monday 4 january</h3><ul><li data-d="2027-01-04" data-f="2027-01-04"><a href="https://www.combloux.com/agenda/pot-de-bienvenue-sur-le-front-de-neige/" target="_blank" rel="noopener">Welcome drink by the slopes</a><span>Combloux, 11 am</span></li></ul></li><li class="jour"><h3>Tuesday 5 january</h3><ul><li data-d="2027-01-05" data-f="2027-01-05"><a href="https://www.combloux.com/agenda/blind-test-et-quizz-combloux/" target="_blank" rel="noopener">Music quiz</a><span>Combloux, 3 pm</span></li></ul></li><li class="jour"><h3>Wednesday 6 january</h3><ul><li data-d="2027-01-06" data-f="2027-01-06"><a href="https://www.megeve-tourisme.fr/agenda/les-lutins-ont-oublie-la-galette/" target="_blank" rel="noopener">The elves’ galette, for children</a><span>Megève, 2 pm</span></li><li data-d="2027-01-06" data-f="2027-01-06"><a href="https://www.megeve-tourisme.fr/agenda/nuit-lumineuse-a-la-balneoforme/" target="_blank" rel="noopener">Pools by night at Le Palais</a><span>Megève, 6 pm</span></li></ul></li><li class="jour"><h3>Thursday 7 january</h3><ul><li data-d="2027-01-07" data-f="2027-01-07"><a href="https://www.combloux.com/agenda/atelier-ma-sonnette-savoyarde/" target="_blank" rel="noopener">Make your own Savoyard bell</a><span>Combloux, 10 am</span></li></ul></li><li class="jour"><h3>Friday 8 january</h3><ul><li data-d="2027-01-08" data-f="2027-01-10"><a href="https://www.combloux.com/mon-agenda/temps-forts/winter-swimming-world-cup-france/" target="_blank" rel="noopener">Winter Swimming World Cup at the lake</a><span>Combloux, until Sunday 10 January</span></li><li data-d="2027-01-08" data-f="2027-01-08"><a href="https://www.combloux.com/agenda/course-nocturne-de-ski-de-randonnee-la-creve-coeur/" target="_blank" rel="noopener">La Crève-Cœur, night ski-touring race</a><span>Combloux, 6.50 pm</span></li></ul></li><li class="jour"><h3>Saturday 9 january</h3><ul><li data-d="2027-01-09" data-f="2027-01-09"><a href="https://www.megeve-tourisme.fr/agenda/ski-de-fond-la-bucheronne-mini-bucheronne/" target="_blank" rel="noopener">La Bûcheronne, cross-country ski race</a><span>Megève, 8 am</span></li></ul></li><li class="jour"><h3>Tuesday 12 january</h3><ul><li data-d="2027-01-12" data-f="2027-01-12"><a href="https://www.megeve-tourisme.fr/agenda/hockey-sur-glace-match-division-1-mont-blanc-vs-nantes/" target="_blank" rel="noopener">Ice hockey, Mont-Blanc v Nantes</a><span>Megève, 7.30 pm</span></li></ul></li><li class="jour"><h3>Thursday 14 january</h3><ul><li data-d="2027-01-14" data-f="2027-01-14"><a href="https://www.combloux.com/agenda/skie-avec-tilou/" target="_blank" rel="noopener">Ski with Tilou the mascot</a><span>Combloux, 10 am</span></li></ul></li></ul>
- <div class="fixe"><h3>Every week</h3><ul><li><b>Combloux market</b><span>Wednesday, 8 am to noon</span></li><li><b>Megève market</b><span>Friday, 8 am to 1 pm</span></li><li><b>Sallanches market</b><span>Saturday, 8 am to 1 pm</span></li></ul></div></div>
+<section id="avis" class="green"><div class="wrap">
+ <div class="livre"><div><h2>The guest book is open</h2><p>Have you stayed at the chalet? Tell future guests about your week.</p><p class="k2">The owner checks that every review comes from a real stay. All are shown, good or less good, newest first.</p></div>
+ <details><summary class="btn">Write a review</summary><form id="fa" novalidate>
+  <fieldset><legend>Your rating</legend><div class="notes"><label><input type="radio" name="note" value="1"><span aria-hidden="true">★</span><span class="v">1 out of 5</span></label><label><input type="radio" name="note" value="2"><span aria-hidden="true">★</span><span class="v">2 out of 5</span></label><label><input type="radio" name="note" value="3"><span aria-hidden="true">★</span><span class="v">3 out of 5</span></label><label><input type="radio" name="note" value="4"><span aria-hidden="true">★</span><span class="v">4 out of 5</span></label><label><input type="radio" name="note" value="5"><span aria-hidden="true">★</span><span class="v">5 out of 5</span></label></div></fieldset>
+  <div class="g"><label>First name and initial<input id="anom" autocomplete="off" placeholder="Claire D."></label><label>Month of your stay<input id="amois" autocomplete="off" placeholder="February 2027"></label></div>
+  <label>Your review<textarea id="amot" rows="5"></textarea></label>
+  <p id="aerr" class="err" role="alert"></p>
+  <button class="btn" type="submit">Prepare my review</button>
+  <div id="aok" class="pret" hidden tabindex="-1"></div></form></details></div>
+ 
 </div></section>
-<section id="ete" class="eau"><div class="wrap split2">
- <div><h2>Swim facing Mont Blanc</h2>
- <p>Four kilometres from the chalet, Combloux’s pool is a natural lake. There is no chlorine: more than 10,000 water plants filter the water, which the sun warms to between 19 and 26 °C.</p>
- <ul class="plain"><li>For little ones: small pool, sand pit and grassy beach, free entry under 5</li><li>For swimmers: four 50 m lanes</li><li>Season from mid-June to early September, reopening in June 2027</li><li>Limited entries: book online in the holidays. No swim shorts, no dogs.</li></ul>
- <p><a class="btn" href="https://www.combloux.com/profiter/eau/se-baigner/plan-eau-biotope-combloux/" target="_blank" rel="noopener">Lake opening times and tickets</a></p></div>
- <div><h2>Play golf</h2><ul class="shops"><li><b>Golf du Mont d’Arbois, 12 km</b>Megève. 18 holes facing the mountains.<a href="https://www.megeve-tourisme.fr/equipements/golf-du-mont-darbois/" target="_blank" rel="noopener">See the course<span class="v">, Golf du Mont d’Arbois</span></a></li><li><b>Airshot Golf Indoor, 8 km</b>Sallanches. Simulators, open all year.<a href="https://airshot-golfindoor.fr/" target="_blank" rel="noopener">See the course<span class="v">, Airshot Golf Indoor</span></a></li><li><b>Golf de Chamonix, 33 km</b>Les Praz. 18 holes, a flat course below Les Drus.<a href="https://hautesavoiemontblanc-tourisme.com/offres/golf-de-chamonix-chamonix-mont-blanc-fr-5885174/" target="_blank" rel="noopener">See the course<span class="v">, Golf de Chamonix</span></a></li><li><b>Golf de Pierre Carrée, 40 km</b>Flaine, Les Carroz. 18 holes at 1,900 m, summer only.<a href="https://www.flaine.com/fiche/golf-de-pierre-carree/" target="_blank" rel="noopener">See the course<span class="v">, Golf de Pierre Carrée</span></a></li><li><b>Golf Le Rocher Blanc, 48 km</b>Le Grand-Bornand. 9 holes, good for beginners.<a href="https://www.legrandbornand.com/golf-le-rocher-blanc.html" target="_blank" rel="noopener">See the course<span class="v">, Golf Le Rocher Blanc</span></a></li></ul></div>
-</div></section>
-<section id="velo" class="jaune"><div class="wrap">
- <div class="intro"><h2>Cycling from the chalet</h2><p>Keep your bikes in the garage, under cover and in the warm. To hire an electric mountain bike or fix a wheel, here is where to go.</p></div>
- <ul class="velos"><li><h3>Riding Zone</h3><p class="lieu">Combloux village, 4 km</p><p>Electric mountain bikes for adults and children, bookable online. Workshop for all brands.</p><p><a href="https://www.lokki.rent/loueur/riding-zone-combloux" target="_blank" rel="noopener">Book a bike<span class="v">, Riding Zone</span></a></p></li><li><h3>Ski and Bike</h3><p class="lieu">Combloux village, 4 km</p><p>In summer, electric mountain bikes and road bikes for hire. Guided rides with LevelUp Vélo.</p><p><a href="https://www.combloux.com/commerces/ski-and-bike-skiset/" target="_blank" rel="noopener">See the shop<span class="v">, Ski and Bike</span></a></p></li><li><h3>Culture Vélo</h3><p class="lieu">Sallanches, 8 km</p><p>A large repair workshop for all brands, with Bosch service for electric bikes.</p><p><a href="https://www.culturevelo.com/-Sallanches-" target="_blank" rel="noopener">See the shop<span class="v">, Culture Vélo</span></a></p></li><li><h3>Mont Blanc Vélo</h3><p class="lieu">At the chalet</p><p>Julien comes out to repair your bike on the spot, in the garage. Tel. +33 6 11 73 61 44.</p><p><a href="https://www.jesuisreparateur.fr/reparateur/57499" target="_blank" rel="noopener">See his services<span class="v">, Mont Blanc Vélo</span></a></p></li></ul>
-</div></section>
-<section id="questions" class="wrap"><h2>Your questions</h2><div class="faq"><div><h3>Where is La Grange de mon père?</h3><p>In a small hamlet between Combloux and Cordon, Haute-Savoie (74920), French Alps, facing Mont Blanc. By road, Combloux is 4 km away, Sallanches 6 km, Megève 9 km and the Saint-Gervais thermal baths 12 km.</p></div><div><h3>How many people does the chalet sleep?</h3><p>Ten, in five bedrooms: three with a double bed, one with two single beds and a large dormitory with three single beds. There is also a baby cot.</p></div><div><h3>How much is a week in 2027?</h3><p>€2,600 a week in February, then from March to early June, except 28 February to 7 March (€2,506). The week drops to €1,500 from 5 June to 1 July. The deposit is €800.</p></div><div><h3>How far are the ski slopes?</h3><p>By car, the Cordon slopes are 8 minutes away (5 km), the Combloux slopes 10 minutes (5 km) and the Princesse gondola, for Megève, 10 minutes (6 km).</p></div><div><h3>Is firewood included?</h3><p>Yes, firewood is provided.</p></div><div><h3>Is the chalet suitable for children and babies?</h3><p>Yes, the chalet is kids-friendly. A cot, a high chair and a small baby food processor are available.</p></div><div><h3>Where can we hire skis near the chalet?</h3><p>In Combloux village, 4 km away: Skiset Ski and Bike and Intersport Le Splendid both take online bookings.</p></div><div><h3>Where can we hire an electric mountain bike or get a bike repaired?</h3><p>In Combloux village, 4 km away, Riding Zone and Ski and Bike hire out electric mountain bikes, and Riding Zone repairs all brands. A mechanic, Mont Blanc Vélo, can also come to the chalet.</p></div><div><h3>Can we swim near the chalet?</h3><p>Yes, from mid-June to early September, at the Combloux biotope lake, 4 km away: chlorine-free swimming, filtered by plants, facing Mont Blanc.</p></div><div><h3>Which golf courses are nearby?</h3><p>The closest is Mont d’Arbois in Megève (18 holes, 12 km). There are also courses in Chamonix, Flaine and Le Grand-Bornand, and indoor golf in Sallanches.</p></div><div><h3>How many kilometres of ski slopes can we reach?</h3><p>100 km with the Portes du Mont-Blanc pass (Combloux, the Jaillet side of Megève and La Giettaz, linked on skis, plus Cordon, not linked). Up to 445 km with the Évasion Mont-Blanc pass, which adds the rest of Megève, Saint-Gervais, Saint-Nicolas de Véroce, Les Contamines-Montjoie and Hauteluce.</p></div><div><h3>Which days are the markets?</h3><p>Wednesday mornings in Combloux, Friday mornings in Megève and Saturday mornings in Sallanches. In Megève, local producers also set up on some Sunday mornings, mostly in the holidays.</p></div><div><h3>Are there spas near the chalet?</h3><p>Yes, nine places welcome day visitors within 15 km, including Les Bains du Mont-Blanc in Saint-Gervais (12 km) and the Palais spa in Megève (9 km).</p></div><div><h3>Do we need a car?</h3><p>It is recommended. By car, Geneva airport is about 70 km away, around one hour.</p></div><div><h3>When do we pay?</h3><p>Nothing is due when you send a request. Once accepted, the owner sends the contract and a payment link.</p></div><div><h3>Where can we park?</h3><p>The chalet has a garage for one car and private outdoor parking for 3 or 4 vehicles.</p></div><div><h3>Is the chalet suitable for cyclists?</h3><p>Yes, very much so: bikes can be kept under cover in the garage, and serviced and maintained there in the warm.</p></div><div><h3>Is smoking allowed?</h3><p>No, the chalet is for non-smokers only.</p></div></div></section>
+<section id="questions" class="wrap"><h2>Your questions</h2><div class="faq"><div><h3>Where is La Grange de mon père?</h3><p>In a small hamlet between Combloux and Cordon, Haute-Savoie (74920), French Alps, facing Mont Blanc. By road, Combloux is 4 km away, Sallanches 6 km, Megève 9 km and the Saint-Gervais thermal baths 12 km.</p></div><div><h3>How many people does the chalet sleep?</h3><p>Ten, in five bedrooms: three with a double bed, one with two single beds and a large dormitory with three single beds. There is also a baby cot.</p></div><div><h3>How much is a week in 2027?</h3><p>€2,600 a week in February, then from March to early June, except 28 February to 7 March (€2,506). The week drops to €1,500 from 5 June to 1 July. The deposit is €800.</p></div><div><h3>When do we pay?</h3><p>Nothing is due when you send a request. Once accepted, the owner sends the contract and a payment link.</p></div><div><h3>Is firewood included?</h3><p>Yes, firewood is provided.</p></div><div><h3>Is the chalet suitable for children and babies?</h3><p>Yes, the chalet is kids-friendly. A cot, a high chair and a small baby food processor are available.</p></div><div><h3>Where can we park?</h3><p>The chalet has a garage for one car and private outdoor parking for 3 or 4 vehicles.</p></div><div><h3>Is the chalet suitable for cyclists?</h3><p>Yes, very much so: bikes can be kept under cover in the garage, and serviced and maintained there in the warm.</p></div><div><h3>Is smoking allowed?</h3><p>No, the chalet is for non-smokers only.</p></div></div></section>
 </main>
-<footer><div class="wrap"><p class="sig">La Grange de mon père</p><p>Chalet to rent, 74920 Combloux, Haute-Savoie, France</p><p><a href="https://www.papvacances.fr/annonce/location-maison-combloux-r207402046" rel="me">Listing on PAP Vacances</a></p><a class="btn" href="#semaines">See available weeks</a></div></footer>
+<footer><div class="wrap"><p class="sig">La Grange de mon père</p><p>Chalet to rent, 74920 Combloux, Haute-Savoie, France</p><p class="ag"><a href="winter.html">Winter</a><a href="summer.html">Summer</a><a href="spas.html">Spas</a><a href="your-stay.html">Your stay</a><a href="https://www.papvacances.fr/annonce/location-maison-combloux-r207402046" rel="me">Listing on PAP Vacances</a></p><a class="btn" href="#semaines">See available weeks</a></div></footer>
 <script>const C={"l": "en", "rates": [["2027-02-06", "2027-02-21", 2600, 372, 7], ["2027-02-21", "2027-02-28", 2600, 372, 0], ["2027-02-28", "2027-03-07", 2506, 358, 0], ["2027-03-07", "2027-06-05", 2600, 372, 7], ["2027-06-05", "2027-06-20", 1500, 215, 14], ["2027-06-20", "2027-07-01", 1500, 215, 7]], "min": "2027-02-06", "max": "2027-07-01", "email": "", "endpoint": "", "pap": "https://www.papvacances.fr/annonce/location-maison-combloux-r207402046"};
 {
 const $=i=>document.getElementById(i),F=C.l==='fr',t=(a,b)=>F?a:b,J=864e5;
@@ -676,9 +585,16 @@ $('f').addEventListener('submit',async e=>{
   row.append(cp,C.email?el('a',t('Ouvrir dans ma messagerie','Open in my email app'),{className:'btn',href:`mailto:${C.email}?subject=${encodeURIComponent('La Grange de mon père, '+$('arrivee').value)}&body=${encodeURIComponent(txt)}`}):el('a',t('Contacter la propriétaire sur PAP','Contact the owner on PAP'),{className:'btn',href:C.pap,target:'_blank',rel:'noopener'}));
   k.append(el('h3',t('Votre demande est prête','Your request is ready')),el('p',C.email?t('Envoyez-la à ','Send it to ')+C.email+'.':t('Copiez-la, puis collez-la dans le message à la propriétaire.','Copy it, then paste it into your message to the owner.')),el('pre',txt),row);k.focus();
 });
-// Calepin : sept jours à partir d'aujourd'hui (heure de Paris) ; les dates passées disparaissent
-const auj=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),fin=iso(day(auj)+6*J);
-document.querySelectorAll('#notes>.jour').forEach(b=>{let n=0;b.querySelectorAll('li').forEach(e=>{const ok=e.dataset.f>=auj&&e.dataset.d<=fin;e.hidden=!ok;n+=ok});b.hidden=!n});
+// Livre d'or : prépare l'avis à envoyer à la propriétaire, qui le vérifie avant affichage
+$('fa').addEventListener('submit',e=>{
+  e.preventDefault();const r=$('fa').querySelector('[name=note]:checked'),x=$('aerr'),fail=(m,n)=>{x.textContent=m;n.focus()};x.textContent='';
+  if(!r)return fail(t('Choisissez une note, de 1 à 5 étoiles.','Choose a rating from 1 to 5 stars.'),$('fa').querySelector('[name=note]'));
+  for(const[k,m]of[['anom',t('Indiquez votre prénom.','Enter your first name.')],['amois',t('Indiquez le mois de votre séjour.','Enter the month of your stay.')],['amot',t('Écrivez quelques mots sur votre séjour.','Write a few words about your stay.')]])if(!$(k).value.trim())return fail(m,$(k));
+  const txt=[t('Avis pour La Grange de mon père','Review for La Grange de mon père'),t('Note : ','Rating: ')+r.value+'/5',t('Nom : ','Name: ')+$('anom').value.trim(),t('Séjour : ','Stay: ')+$('amois').value.trim(),'',$('amot').value.trim()].join('\n'),k=$('aok'),row=el('div','',{className:'row'}),cp=el('button',t('Copier mon avis','Copy my review'),{type:'button',className:'btn alt'});
+  cp.onclick=()=>navigator.clipboard.writeText(txt).then(()=>cp.textContent=t('Avis copié','Review copied'),()=>cp.textContent=t('Sélectionnez le texte pour le copier','Select the text to copy it'));
+  row.append(cp,C.email?el('a',t('Ouvrir dans ma messagerie','Open in my email app'),{className:'btn',href:`mailto:${C.email}?subject=${encodeURIComponent(t('Avis, La Grange de mon père','Review, La Grange de mon père'))}&body=${encodeURIComponent(txt)}`}):el('a',t('Contacter la propriétaire sur PAP','Contact the owner on PAP'),{className:'btn',href:C.pap,target:'_blank',rel:'noopener'}));
+  k.replaceChildren(el('h3',t('Votre avis est prêt','Your review is ready')),el('p',t('Envoyez-le à la propriétaire. Il apparaîtra ici après vérification.','Send it to the owner. It will appear here once checked.')),el('pre',txt),row);k.hidden=false;k.focus();
+});
 }
 </script>
 </body>
